@@ -1,0 +1,8 @@
+{
+  "name": "Elektron Kutubxona va O'quv Qo'llanmalari",
+  "description": "O'quv qo'llanmalari uchun elektron kutubxona - kitoblarni yuklab olish, offlayn o'qish, shaxsiy statistika, oylik maqsadlar va forum muhokamalari bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
